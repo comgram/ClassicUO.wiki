@@ -1,0 +1,32 @@
+* [**Home**](https://github.com/andreakarasho/ClassicUO/wiki)
+* [**New Features**](https://github.com/andreakarasho/ClassicUO/wiki/New-Features)
+  * [Toggle Static Objects](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects)
+  * [Anchor System](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
+  * [In Game Counters](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
+  * [Activated Chat System](https://github.com/andreakarasho/ClassicUO/wiki/Activated-Chat-System)
+  * [Container Gump Scaling](https://github.com/andreakarasho/ClassicUO/wiki/Container-Gump-Scaling)
+  * [Custom Info Bar](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Info-Bar)
+  * [Party Invite Gump](https://github.com/andreakarasho/ClassicUO/wiki/Party-Invite-Gump)
+* **Help**
+  * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
+  * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
+* **Options Menu**
+  * [General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-General)
+  * [Sounds](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Sounds)
+  * [Video](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Video)
+  * [Macro](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Macro)
+  * [Fonts](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Fonts)
+  * [Speech](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Speech)
+  * [Combat](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Combat)
+  * [Counters](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
+  * [Experimental](https://github.com/andreakarasho/ClassicUO/wiki/Option-Menu:-Experimental)
+  * [Info Bar](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Info-Bar)
+  * [Containers](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Containers)
+
+[![**Donate**](https://img.shields.io/badge/paypal-donate-yellow.svg)](https://www.paypal.me/muskara) 
+
+[![Patreon](https://raw.githubusercontent.com/wiki/ocornut/imgui/web/patreon_02.png)](http://www.patreon.com/classicuo)
+
+<a href="https://discord.gg/VdyCpjQ">
+        <img src="https://img.shields.io/discord/458277173208547350.svg?logo=discord"
+            alt="Discord"></a> 
