@@ -5,6 +5,8 @@
 4. Hold the **alt** key to bring up the unlock option to remove a single bar, or to close the group as a whole
 
 
+***
+
 1. 생명력 막대를 드래그하여 하나의 그룹으로 만들 수 있다.
 2. 해당 그룹은 게임 스크린 어디든지 드래그하여 이동 가능하다.
 3. 해당 그룹은 일반 검프와는 다르게 마우스 오른쪽 클릭을 하여 닫을 수 없다.
