@@ -1,5 +1,7 @@
 ClassicUO makes it even easier to toggle static objects with options directly in the client.  This cuts out the need for tedious "tree hacks" and other .mul file patches that can corrupt game files.
 
+클래식유오는 정적인 물체를 쉽게 숨기거나 보이게 할 수 있다.
+
 ## Hide Roof Tiles
 Hides all roof tiles allowing you to see what (or who) is inside.
 
