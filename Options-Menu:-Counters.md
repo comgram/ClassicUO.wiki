@@ -17,7 +17,7 @@ Items can also be used directly from the counter bar by double clicking on the i
 
 **Highlight on use**: Highlights the counter item when used (_not implemented_) 등록된 아이템이 사용되면 표시한다.
 
-**Highlight red when amount is below**: Set an amount to warn when the counters get below that number.  Box highlights red. 등록된 아이템 정해진 개수 아래로 떨어지면 경고의 의미로 빨간색으로 표시한다.
+**Highlight red when amount is below**: Set an amount to warn when the counters get below that number.  Box highlights red. 등록된 아이템들의 경고 개수를 정한다. 등록된 아이템이 정해진 개수 아래로 떨어지면 경고의 의미로 빨간색으로 표시한다.
 
 **Counter Layout**
 
