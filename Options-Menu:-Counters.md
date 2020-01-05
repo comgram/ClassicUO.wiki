@@ -13,21 +13,25 @@ Items can also be used directly from the counter bar by double clicking on the i
 
 ![](https://i.postimg.cc/FKX5XQYZ/counters.png)
 
-**Enable Counters**: Enable the in game counter system
+**Enable Counters**: Enable the in game counter system 카운터 시스템을 사용한다.
 
-**Highlight on use**: Highlights the counter item when used (_not implemented_)
+**Highlight on use**: Highlights the counter item when used (_not implemented_) 등록된 아이템이 사용되면 표시한다.
 
-**Highlight red when amount is below**: Set an amount to warn when the counters get below that number.  Box highlights red.
+**Highlight red when amount is below**: Set an amount to warn when the counters get below that number.  Box highlights red. 등록된 아이템 정해진 개수 아래로 떨어지면 경고의 의미로 빨간색으로 표시한다.
 
 **Counter Layout**
 
-**Cell Size**: Sets the size of the counter boxes
+**Cell Size**: Sets the size of the counter boxes 카운터 상자의 크기
 
-**Rows**: Number of rows for the counter bar
+**Rows**: Number of rows for the counter bar 카운터 막대의 오(row) 수
 
-**Columns**: Number of columns for the counter bar
+**Columns**: Number of columns for the counter bar 카운터 막대의 열(column) 수
 
 Counters can be set up horizontally or vertically.  You can also use multiple columns or rows to create a full grid.
+
+***
+
+카운터 막대는 수평이나 수직으로 할 수 있으며, 오와 열의 수는 여러개로 하여 그리드로 표시 가능하다.
 
 ![](https://i.postimg.cc/QxPZS7sv/counters-h.png)
 
