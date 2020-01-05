@@ -5,8 +5,8 @@ To remove an item use [alt + right click].
 Items can also be used directly from the counter bar by double clicking on the image.
 
 > 아이템을 카운터 막대로 드래그하여 카운팅하여 보여줄 아이템을 추가할 수 있다.
-카운팅 아이템을 제거하기 위해서는 [알트 + 오른쪽 클릭]을 사용한다.
-카운터 막대에 추가된 아이템은 카운터 막대상에서 더블클릭을 하여 바로 사용할 수 있다.
+> 카운팅 아이템을 제거하기 위해서는 [알트 + 오른쪽 클릭]을 사용한다.
+> 카운터 막대에 추가된 아이템은 카운터 막대상에서 더블클릭을 하여 바로 사용할 수 있다.
 
 ![](https://i.postimg.cc/FKX5XQYZ/counters.png)
 
